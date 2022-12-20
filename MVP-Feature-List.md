@@ -28,6 +28,7 @@
 ## Upload Dog Images - AWS s3
 * Users must upload at least 3 photos to complete dog profile
 
+## Bonus
 ## Direct Messages - Live Chat
 * View all sent and received messages from another user or group
 * Send messages
