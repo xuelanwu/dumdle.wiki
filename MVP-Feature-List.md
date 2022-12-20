@@ -24,15 +24,15 @@
 * Users can create tags
 * Users can delete the tag they create
 
-## Upload Dog Images - AWS s3
-* Users must upload at least 3 photos to complete dog profile
-
-## Bonus
 ## Direct Messages - Live Chat
 * View all sent and received messages from another user or group
 * Send messages
 * (optional) Update a sent message by sender
 * (optional) Delete a sent message by sender
+
+## Bonus
+## Upload Dog Images - AWS s3
+* Users must upload at least 3 photos to complete dog profile
 
 ## Google Maps API
 * Users can see how far away they are form each other
