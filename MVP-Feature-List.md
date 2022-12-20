@@ -13,17 +13,16 @@
 * Users can delete the profile
 * Users can browse other dogs
 
-## Tags
-* Dogs will have default tags based on their profile if their owners don't want to create one
-* Users can create tags
-* Only users who create the tag can edit it
-* Only users who create the tag can delete it
-
 ## Friending
 * Users can like other dogs
 * Users can block other dogs
 * Users can see the list of matched dogs
 * Dogs will be matched if they like each other
+
+## Tags
+* Dogs will have default tags based on their profile if their owners don't want to create one
+* Users can create tags
+* Users can delete the tag they create
 
 ## Upload Dog Images - AWS s3
 * Users must upload at least 3 photos to complete dog profile
