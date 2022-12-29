@@ -31,7 +31,7 @@
 * (optional) Delete a sent message by sender
 
 ## Bonus
-## Upload Dog Images - AWS s3
+## Upload Dog Images - Firebase
 * Users must upload at least 3 photos to complete dog profile
 
 ## Google Maps API
