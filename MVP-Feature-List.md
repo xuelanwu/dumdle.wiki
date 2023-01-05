@@ -7,7 +7,7 @@
 ## Hosting on Heroku
 
 ## Logged in required for all features
-## Dogs
+## Dog Profiles
 * Users can create a profile for their dog
 * Users can edit the profile
 * Users can delete the profile
