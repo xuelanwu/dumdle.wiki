@@ -32,7 +32,7 @@
 ## Bonus
 ## Tags
 * Dogs will have default tags based on their profile if their owners don't want to create one
-* Users can create tags
+* Users can create tags to show their dog's personality
 * Users can delete the tag they create
 
 ## Google Maps API
