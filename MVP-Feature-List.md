@@ -4,8 +4,6 @@
 * Logged in users are directed to their home feed where other user's profile is shown.
 * Logged out users are directed to a splash page asking them to login again.
 
-## Hosting on Heroku
-
 ## Logged in required for all features
 ## Dog Profiles
 * Users can create a profile for their dog
@@ -17,12 +15,13 @@
 * Users can like other dogs
 * Users can block other dogs
 * Users can see the list of matched dogs
-* Dogs will be matched if they like each other
+* Users can see the list of pending queue
+* Dogs will be matched only if they like each other
 
-## Tags
-* Dogs will have default tags based on their profile if their owners don't want to create one
-* Users can create tags
-* Users can delete the tag they create
+## Upload Dog Images - Firebase
+* Users must upload at least 3 photos to complete dog profile
+* Users can see profile images on profile page
+* Users can delete profile images
 
 ## Direct Messages - Live Chat
 * View all sent and received messages from another user or group
@@ -31,8 +30,10 @@
 * (optional) Delete a sent message by sender
 
 ## Bonus
-## Upload Dog Images - Firebase
-* Users must upload at least 3 photos to complete dog profile
+## Tags
+* Dogs will have default tags based on their profile if their owners don't want to create one
+* Users can create tags
+* Users can delete the tag they create
 
 ## Google Maps API
 * Users can see how far away they are form each other
